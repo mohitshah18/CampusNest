@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusNest helps students explore college clubs, events and campus activities.">
+  <title>CampusNest | Student Club Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="logo.svg" alt="CampusNest logo">
+      <span><strong>CampusNest</strong><small>NIET Student Community</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="#clubs">Clubs</a>
+      <a href="table.html">Events</a>
+      <a href="form.html">Registration</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">Discover • Participate • Grow</span>
+        <h1>Find your people.<br><span>Find your place.</span></h1>
+        <p>Explore NIET student communities, discover campus events and take part in activities beyond the classroom — all in one place.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="form.html">Join a club <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#clubs">Explore clubs</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration representing campus communities">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-center">CAMPUS<br><b>TOGETHER</b></div>
+        <span class="float-card card-tech">⌘ <small>TECH</small></span>
+        <span class="float-card card-art">✦ <small>CULTURE</small></span>
+        <span class="float-card card-sport">◎ <small>SPORTS</small></span>
+      </div>
+    </section>
+
+    <section class="section" id="clubs">
+      <div class="section-heading">
+        <div><span class="eyebrow">Find your community</span><h2>Explore clubs & communities</h2></div>
+        <p>Choose an interest, meet like-minded students and learn by doing.</p>
+      </div>
+<p class="note">Community categories are proposed for this student project; official group names and availability require confirmation.</p><div class="filters"><label>Search communities <input id="communitySearch" placeholder="Search by name or interest"></label><label>Category <select id="categoryFilter"><option value="">All categories</option><option>Entrepreneurship</option><option>Technical</option><option>Cultural</option><option>Sports</option><option>Creative</option><option>Social Welfare</option><option>Professional</option></select></label></div><div class="card-grid three" id="communityGrid"><article class="club-card" data-category="Entrepreneurship"><div class="club-icon icon-tech">✦</div><span class="tag">Entrepreneurship</span><h3>E-Cell</h3><p>Startup ideas, innovation and entrepreneurship.</p><a class="text-link" href="form.html?club=E-Cell">Join community →</a></article><article class="club-card" data-category="Technical"><div class="club-icon icon-tech">✦</div><span class="tag">Technical</span><h3>Coding &amp; AI/ML</h3><p>Programming, machine learning and collaborative projects.</p><a class="text-link" href="form.html?club=Coding%20%26%20AI/ML">Join community →</a></article><article class="club-card" data-category="Technical"><div class="club-icon icon-tech">✦</div><span class="tag">Technical</span><h3>Robotics &amp; Web Development</h3><p>Build prototypes and websites together.</p><a class="text-link" href="form.html?club=Robotics%20%26%20Web%20Development">Join community →</a></article><article class="club-card" data-category="Cultural"><div class="club-icon icon-tech">✦</div><span class="tag">Cultural</span><h3>Dance, Music &amp; Theatre</h3><p>Performances and creative expression.</p><a class="text-link" href="form.html?club=Dance%2C%20Music%20%26%20Theatre">Join community →</a></article><article class="club-card" data-category="Sports"><div class="club-icon icon-tech">✦</div><span class="tag">Sports</span><h3>Sports Community</h3><p>Team games and campus sporting activities.</p><a class="text-link" href="form.html?club=Sports%20Community">Join community →</a></article><article class="club-card" data-category="Creative"><div class="club-icon icon-tech">✦</div><span class="tag">Creative</span><h3>Photography &amp; Fine Arts</h3><p>Visual storytelling and art.</p><a class="text-link" href="form.html?club=Photography%20%26%20Fine%20Arts">Join community →</a></article><article class="club-card" data-category="Social Welfare"><div class="club-icon icon-tech">✦</div><span class="tag">Social Welfare</span><h3>Social Service &amp; Environment</h3><p>Volunteering and sustainability.</p><a class="text-link" href="form.html?club=Social%20Service%20%26%20Environment">Join community →</a></article><article class="club-card" data-category="Professional"><div class="club-icon icon-tech">✦</div><span class="tag">Professional</span><h3>Developer Communities &amp; Student Chapters</h3><p>Peer learning, networking and technical workshops.</p><a class="text-link" href="form.html?club=Developer%20Communities%20%26%20Student%20Chapters">Join community →</a></article></div><p id="noResults" hidden>No matching communities.</p>
+    </section>
+
+    <section class="feature-band">
+      <div><span class="eyebrow light">Campus life, organised</span><h2>One campus.<br>Many opportunities.</h2><p>Keep track of club activities and find a simple way to get involved.</p></div>
+      <div class="feature-stats"><div><strong>07</strong><span>Club categories</span></div><div><strong>01</strong><span>Central place</span></div><div><strong>∞</strong><span>Ways to learn</span></div></div>
+    </section>
+
+    <section class="section" id="events">
+      <div class="section-heading">
+        <div><span class="eyebrow">What's happening</span><h2>Campus events</h2></div>
+        <a class="text-link" href="table.html">View event list →</a>
+      </div>
+      <div class="event-preview">
+        <div class="event-date"><strong>12</strong><span>DEC</span></div>
+        <div><span class="tag">Technical Club</span><h3>Web Development Workshop</h3><p>Learn the basics of building and styling a website.</p></div>
+        <span class="event-label">Sample event</span>
+      </div>
+      <p class="note">Event names and dates shown here are sample project content. Replace them with confirmed college announcements before publishing.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><span class="eyebrow light">Need information?</span><h2>Get in touch</h2><p>For club-related questions, contact the student club coordination team.</p></div>
+      <div class="contact-details"><p><span>Email</span><strong>campusnest@example.com</strong></p><p><span>Website</span><strong>CampusNest Student Clubs</strong></p><a class="btn btn-light" href="contact.html">Contact page →</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 CampusNest. All rights reserved.</span><span>Independent student project for NIET; not an official college portal.</span></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Registration | CampusNest</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img class="brand-mark" src="logo.svg" alt="CampusNest logo"><span><strong>CampusNest</strong><small>NIET Student Community</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#clubs">Clubs</a><a href="table.html">Events</a><a class="active" href="form.html">Registration</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main class="page-main">
+    <section class="page-intro"><span class="eyebrow">Become a member</span><h1>Club registration</h1><p>Share a few details and choose the club you would like to explore.</p></section>
+    <section class="form-layout">
+      <aside class="form-aside"><div class="aside-symbol">✦</div><h2>Make campus life count.</h2><p>Joining a club is a way to learn new skills, work with others and participate in campus activities.</p><ul><li>Explore your interests</li><li>Meet other students</li><li>Learn through activities</li></ul></aside>
+      <form class="form-card" id="registrationForm" novalidate>
+        <h2>Student details</h2><p class="form-subtitle">All fields marked * are required.</p>
+        <label for="name">Full name *</label><input id="name" name="name" type="text" placeholder="Enter your full name" autocomplete="name" required>
+        <label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+        <label for="studentId">Student ID (optional)</label><input id="studentId" name="studentId" type="text" placeholder="Enter your student ID">
+        <label for="club">Select a club *</label><select id="club" name="club" required><option value="">Choose a community</option><option>E-Cell</option><option>Coding &amp; AI/ML</option><option>Robotics &amp; Web Development</option><option>Dance, Music &amp; Theatre</option><option>Sports Community</option><option>Photography &amp; Fine Arts</option><option>Social Service &amp; Environment</option><option>Developer Communities &amp; Student Chapters</option></select>
+        <label for="reason">Why would you like to join? *</label><textarea id="reason" name="reason" rows="4" placeholder="Tell us briefly about your interest" required></textarea>
+        <label class="check-row"><input type="checkbox" id="consent" required><span>I confirm that the details provided are correct. *</span></label>
+        <div class="form-actions"><button class="btn btn-primary" type="submit">Submit registration →</button><button class="btn btn-muted" type="reset">Reset form</button></div>
+        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+        <p class="note">Demo only: this form validates and saves only the selected community and submission time in this browser's local storage. It does not send data to the college or a server.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© 2026 CampusNest</span><a href="index.html">Back to home</a></footer>
+</body>
+</html>
